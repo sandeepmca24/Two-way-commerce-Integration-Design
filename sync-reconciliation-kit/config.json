@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "ownership": {
+    "product.name": "erp",
+    "product.description": "erp",
+    "stock.quantity": "erp",
+    "price.amount": "erp",
+    "price.taxBasis": "erp",
+    "order": "channel",
+    "fulfilment.status": "erp"
+  },
+  "acceptedSources": ["erp", "shopify", "amazon", "ebay"],
+  "channelOrderSources": ["shopify", "amazon", "ebay"],
+  "requiredPriceFields": ["price.amount", "price.currency", "price.taxBasis", "price.effectiveAt", "price.priceListId"]
+}
