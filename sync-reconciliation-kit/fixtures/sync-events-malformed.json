@@ -1,0 +1,6 @@
+{
+  "events": [
+    {"eventId":"m-001","source":"erp","type":"stock.updated","tenantId":"demo","occurredAt":"2026-01-01T10:00:00Z","version":0},
+    {"source":"erp","type":"product.updated","tenantId":"demo","occurredAt":"2026-01-01T10:01:00Z","version":1,"entity":{"id":"SKU-101"}}
+  ]
+}
